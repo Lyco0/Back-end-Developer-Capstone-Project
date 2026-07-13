@@ -1,11 +1,5 @@
 # Little Lemon Web Application
 
-## Introduction 
-This is the final project for Meta Back-End Developer Capstone course (https://www.coursera.org/learn/back-end-developer-capstone/)
-
-This web application utilizes Django + DRF + djoser + MySql
-There is a simple static page with url: http://localhost:8000/restaurant/
-
 ## APIs
 ```restaurant/api/menu```
 Allow all authenticated users to view the menu items
